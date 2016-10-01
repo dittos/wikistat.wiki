@@ -1,1 +1,1 @@
-Welcome to the wikistat wiki!
+Test
